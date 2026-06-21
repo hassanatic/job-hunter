@@ -1,0 +1,46 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# builds
+.next/
+out/
+dist/
+build/
+.turbo/
+
+# env
+.env
+.env.local
+.env*.local
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# os / editor
+.DS_Store
+*.pem
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# testing
+coverage/
+playwright-report/
+test-results/
+
+# misc
+*.tsbuildinfo
+next-env.d.ts
+
+# worker — persistent browser profile + scrape diagnostics (never commit)
+.job-hunter/
+linkedin-profile/
+linkedin-debug.html
+linkedin-debug.png
+easy-apply-debug.html
+easy-apply-debug.png
+.smoke-profile/
